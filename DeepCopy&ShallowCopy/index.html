@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let originalObj ={
+            name:"Ajay",
+            address:{city:"Delhi"}
+        };
+        // let shallowCopy =Object.assign({},originalObj);
+        let shallowCopy={...originalObj};
+        let deepCopy= JSON.parse(json.stringify(originalObj));
+    originalObj.address.city = "Mumbai";
+    console.log(shallowCopy.address.city);
+    console.log(deepCopy.address.city);
+    
+        
+    </script>
+</body>
+</html>
